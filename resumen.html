@@ -349,6 +349,38 @@
         </div>
 
       </div>
+
+      <!-- TARJETA: HISTORIAL DE DATOS DIARIOS Y ANUALES EN EXCEL (WLK + DOWNLD08) -->
+      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/60 rounded-2xl p-5 sm:p-6 shadow-sm">
+        
+        <!-- Encabezado de la Sección Excel -->
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-slate-100 dark:border-slate-700/50 pb-4">
+          <div>
+            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 mb-1 border border-emerald-200 dark:border-emerald-800">
+              <i data-feather="database" class="h-3.5 w-3.5"></i> Base Histórica en Excel (.xlsx)
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-800 dark:text-white flex items-center gap-2">
+              Historial de Datos Diarios y Horarios
+            </h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+              Archivo incremental generado automáticamente desde la base <code class="font-mono text-[11px] bg-slate-100 dark:bg-slate-900 px-1 py-0.5 rounded">wlk/</code> y complementado con <code class="font-mono text-[11px] bg-slate-100 dark:bg-slate-900 px-1 py-0.5 rounded">downld08/02</code>.
+            </p>
+          </div>
+          
+          <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-900/60 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700">
+            <i data-feather="layers" class="h-4 w-4 text-emerald-500"></i>
+            <span id="badge-total-historico">Cargando base histórica...</span>
+          </div>
+        </div>
+
+        <!-- Contenedor dinámico de Resumen Diario + Archivos Anuales -->
+        <div id="contenedor-historico-excel" class="mt-5 space-y-5">
+          <div class="text-center py-6 text-slate-400 text-xs flex items-center justify-center gap-2">
+            <i data-feather="loader" class="h-4 w-4 animate-spin"></i> Cargando catálogo de archivos Excel...
+          </div>
+        </div>
+
+      </div>
     </section>
 
 <!-- =============================================================== -->
@@ -1786,6 +1818,138 @@
       feather.replace();
     }
 
+    // =========================================================================
+    // GESTIÓN DEL HISTORIAL DE DATOS EN EXCEL (WLK + DOWNLD08/02)
+    // =========================================================================
+    async function cargarHistoricoExcel() {
+      const container = document.getElementById('contenedor-historico-excel');
+      const badgeTotal = document.getElementById('badge-total-historico');
+      if (!container) return;
+
+      let catalog = null;
+      try {
+        const res = await fetch('historico.json?t=' + new Date().getTime());
+        if (res.ok) {
+          catalog = await res.json();
+        }
+      } catch (err) {
+        console.warn("No se pudo cargar historico.json:", err);
+      }
+
+      if (!catalog || !Array.isArray(catalog.anios) || catalog.anios.length === 0) {
+        if (badgeTotal) badgeTotal.innerText = "Sin archivos disponibles";
+        container.innerHTML = `
+          <div class="text-center py-6 text-slate-400 text-xs">
+            No se encontró el catálogo <code class="font-mono">historico.json</code> en este momento.
+          </div>
+        `;
+        return;
+      }
+
+      const fmtNum = (n) => (typeof n === 'number' ? n.toLocaleString('es-AR') : '--');
+
+      if (badgeTotal) {
+        badgeTotal.innerText = `${catalog.total_anios} años • ${fmtNum(catalog.total_registros)} registros`;
+      }
+
+      const diario = catalog.resumen_diario;
+      let html = '';
+
+      if (diario && diario.archivo) {
+        const nombreDiario = diario.archivo.split('/').pop();
+        html += `
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-4 sm:p-5 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/40 dark:to-teal-950/30 border-2 border-emerald-500/70 shadow-sm">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-600 text-white">Recomendado</span>
+                <span class="text-[11px] font-mono text-emerald-700 dark:text-emerald-300 font-semibold">${diario.desde} → ${diario.hasta}</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-slate-800 dark:text-white">
+                Resumen Diario Histórico Consolidado (${catalog.total_anios} años)
+              </h3>
+              <p class="text-xs text-slate-600 dark:text-slate-300">
+                ${fmtNum(diario.dias)} días con temperatura (med/máx/mín), humedad, punto de rocío, presión, lluvia total, intensidad máx., viento, radiación/energía solar, UV y ET.
+                <span class="text-slate-500 dark:text-slate-400 font-medium">(${diario.tamano_legible})</span>
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <a href="${diario.archivo}" download="${nombreDiario}" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-xs sm:text-sm font-bold shadow-sm transition-all hover:scale-[1.02]">
+                <i data-feather="download" class="h-4 w-4"></i>
+                <span>Descargar Diario (.xlsx)</span>
+              </a>
+              <a href="downld08.xlsx" download="downld08.xlsx" title="Últimos 8 días (formato original WeatherLink)" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 text-xs font-semibold transition-all">
+                <i data-feather="clock" class="h-3.5 w-3.5"></i>
+                <span>Últimos 8 días</span>
+              </a>
+            </div>
+          </div>
+        `;
+      }
+
+      html += `
+        <div class="space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300 flex items-center gap-1.5">
+              <i data-feather="calendar" class="h-3.5 w-3.5 text-emerald-500"></i>
+              Datos Crudos por Intervalo — Separados por Año (38 columnas tipo downld08.xlsx)
+            </h3>
+            <span class="text-[11px] text-slate-400 dark:text-slate-500">
+              Actualizado: ${catalog.actualizado || '--'}
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-2.5">
+      `;
+
+      catalog.anios.forEach(it => {
+        const nombreArchivo = (it.archivo || '').split('/').pop() || `ema_cerrillos_${it.anio}.xlsx`;
+        const intervalos = Array.isArray(it.intervalos_min) && it.intervalos_min.length > 0
+          ? it.intervalos_min.join('/') + ' min'
+          : '--';
+
+        html += `
+          <div class="flex flex-col justify-between p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500/80 shadow-sm hover:shadow transition-all">
+            <div class="flex items-center justify-between pb-1.5 border-b border-slate-100 dark:border-slate-700/60">
+              <span class="text-sm font-extrabold text-slate-800 dark:text-white">${it.anio}</span>
+              <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 font-mono">XLSX</span>
+            </div>
+
+            <div class="py-2 text-[10px] text-slate-500 dark:text-slate-400 space-y-0.5">
+              <div class="flex justify-between">
+                <span>Registros:</span>
+                <span class="font-bold text-slate-700 dark:text-slate-200">${fmtNum(it.registros)}</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Días:</span>
+                <span class="font-semibold text-slate-600 dark:text-slate-300">${fmtNum(it.dias)}</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Paso:</span>
+                <span class="font-mono text-slate-600 dark:text-slate-300">${intervalos}</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Tamaño:</span>
+                <span class="font-semibold text-emerald-600 dark:text-emerald-400">${it.tamano_legible || '--'}</span>
+              </div>
+            </div>
+
+            <a href="${it.archivo}" download="${nombreArchivo}" title="${it.desde} al ${it.hasta}" class="w-full inline-flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-[11px] font-semibold transition-all">
+              <i data-feather="download" class="h-3 w-3"></i>
+              <span>Descargar</span>
+            </a>
+          </div>
+        `;
+      });
+
+      html += `
+          </div>
+        </div>
+      `;
+
+      container.innerHTML = html;
+      feather.replace();
+    }
+
 async function cargarReportes() {
       const iconRefresh = document.getElementById('icon-refresh');
       if (iconRefresh) iconRefresh.classList.add('animate-spin');
@@ -1837,6 +2001,13 @@ async function cargarReportes() {
           console.warn("Error cargando informes PDF:", ePdf);
         }
 
+        // Cargar Historial de Datos en Excel (WLK + downld08/02)
+        try {
+          await cargarHistoricoExcel();
+        } catch (eXls) {
+          console.warn("Error cargando historial Excel:", eXls);
+        }
+
       } catch (err) {
         console.error("Error al cargar los reportes meteorológicos:", err);
       } finally {
@@ -1851,6 +2022,7 @@ async function cargarReportes() {
     document.addEventListener("DOMContentLoaded", () => {
       cargarReportes();
       cargarInformesPDF();
+      cargarHistoricoExcel();
     });
   </script>
 </body>
