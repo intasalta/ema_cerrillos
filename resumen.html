@@ -1853,6 +1853,7 @@
       }
 
       const diario = catalog.resumen_diario;
+      const cacheVer = encodeURIComponent(catalog.actualizado || String(Date.now()));
       let html = '';
 
       if (diario && diario.archivo) {
@@ -1873,11 +1874,11 @@
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-2 shrink-0">
-              <a href="${diario.archivo}" download="${nombreDiario}" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-xs sm:text-sm font-bold shadow-sm transition-all hover:scale-[1.02]">
+              <a href="${diario.archivo}?v=${cacheVer}" download="${nombreDiario}" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-xs sm:text-sm font-bold shadow-sm transition-all hover:scale-[1.02]">
                 <i data-feather="download" class="h-4 w-4"></i>
                 <span>Descargar Diario (.xlsx)</span>
               </a>
-              <a href="downld08.xlsx" download="downld08.xlsx" title="Últimos 8 días (formato original WeatherLink)" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 text-xs font-semibold transition-all">
+              <a href="downld08.xlsx?v=${cacheVer}" download="downld08.xlsx" title="Últimos 8 días (formato original WeatherLink)" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 text-xs font-semibold transition-all">
                 <i data-feather="clock" class="h-3.5 w-3.5"></i>
                 <span>Últimos 8 días</span>
               </a>
@@ -1933,7 +1934,7 @@
               </div>
             </div>
 
-            <a href="${it.archivo}" download="${nombreArchivo}" title="${it.desde} al ${it.hasta}" class="w-full inline-flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-[11px] font-semibold transition-all">
+            <a href="${it.archivo}?v=${encodeURIComponent(it.actualizado || catalog.actualizado || '')}" download="${nombreArchivo}" title="${it.desde} al ${it.hasta}" class="w-full inline-flex items-center justify-center gap-1 py-1.5 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-[11px] font-semibold transition-all">
               <i data-feather="download" class="h-3 w-3"></i>
               <span>Descargar</span>
             </a>
