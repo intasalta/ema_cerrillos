@@ -61,7 +61,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No hay cambios nuevos en el historial Excel."
           else
-            git commit -m "Auto: Actualización incremental del historial Excel (WLK/downld) [skip ci]"
+            git commit -m "Auto: Actualización incremental del historial Excel (WLK/downld)"
             BRANCH="${GITHUB_REF_NAME:-main}"
             for i in 1 2 3; do
               git pull --rebase --autostash origin "$BRANCH" || exit 1
