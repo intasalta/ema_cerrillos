@@ -1,9 +1,9 @@
 {
   "estacion": "EMA Cerrillos - INTA EEA Salta",
-  "actualizado": "2026-12-19 11:18",
+  "actualizado": "2026-12-19 12:18",
   "total_anios": 21,
   "total_dias": 7378,
-  "total_registros": 202670,
+  "total_registros": 202671,
   "rango": {
     "desde": "12/07/2006",
     "hasta": "19/12/2026"
@@ -13,14 +13,14 @@
     "dias": 7378,
     "desde": "12/07/2006",
     "hasta": "19/12/2026",
-    "tamano_bytes": 1080149,
+    "tamano_bytes": 1080158,
     "tamano_legible": "1.03 MB"
   },
   "anios": [
     {
       "anio": 2026,
       "archivo": "historico/ema_cerrillos_2026.xlsx",
-      "registros": 8582,
+      "registros": 8583,
       "dias": 353,
       "desde": "01/01/2026",
       "hasta": "19/12/2026",
@@ -29,9 +29,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1319928,
+      "tamano_bytes": 1320092,
       "tamano_legible": "1.26 MB",
-      "actualizado": "2026-12-19 11:18"
+      "actualizado": "2026-12-19 12:18"
     },
     {
       "actualizado": "2026-12-19 02:13",
