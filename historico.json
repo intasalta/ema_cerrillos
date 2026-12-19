@@ -1,9 +1,9 @@
 {
   "estacion": "EMA Cerrillos - INTA EEA Salta",
-  "actualizado": "2026-12-19 02:13",
+  "actualizado": "2026-12-19 02:19",
   "total_anios": 21,
   "total_dias": 7377,
-  "total_registros": 202660,
+  "total_registros": 202661,
   "rango": {
     "desde": "12/07/2006",
     "hasta": "18/12/2026"
@@ -13,14 +13,14 @@
     "dias": 7377,
     "desde": "12/07/2006",
     "hasta": "18/12/2026",
-    "tamano_bytes": 1080013,
+    "tamano_bytes": 1080012,
     "tamano_legible": "1.03 MB"
   },
   "anios": [
     {
       "anio": 2026,
       "archivo": "historico/ema_cerrillos_2026.xlsx",
-      "registros": 8572,
+      "registros": 8573,
       "dias": 352,
       "desde": "01/01/2026",
       "hasta": "18/12/2026",
@@ -29,316 +29,316 @@
         1,
         60
       ],
-      "tamano_bytes": 1318379,
+      "tamano_bytes": 1318525,
       "tamano_legible": "1.26 MB",
-      "actualizado": "2026-12-19 02:13"
+      "actualizado": "2026-12-19 02:19"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2025,
       "archivo": "historico/ema_cerrillos_2025.xlsx",
-      "registros": 8753,
-      "dias": 365,
       "desde": "01/01/2025",
+      "dias": 365,
       "hasta": "31/12/2025",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8753,
       "tamano_bytes": 1319199,
-      "tamano_legible": "1.26 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.26 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2024,
       "archivo": "historico/ema_cerrillos_2024.xlsx",
-      "registros": 8387,
-      "dias": 351,
       "desde": "01/01/2024",
+      "dias": 351,
       "hasta": "31/12/2024",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8387,
       "tamano_bytes": 1280791,
-      "tamano_legible": "1.22 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.22 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2023,
       "archivo": "historico/ema_cerrillos_2023.xlsx",
-      "registros": 8727,
-      "dias": 365,
       "desde": "01/01/2023",
+      "dias": 365,
       "hasta": "31/12/2023",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8727,
       "tamano_bytes": 1351341,
-      "tamano_legible": "1.29 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.29 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2022,
       "archivo": "historico/ema_cerrillos_2022.xlsx",
-      "registros": 8757,
-      "dias": 365,
       "desde": "01/01/2022",
+      "dias": 365,
       "hasta": "31/12/2022",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8757,
       "tamano_bytes": 1363959,
-      "tamano_legible": "1.30 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.30 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2021,
       "archivo": "historico/ema_cerrillos_2021.xlsx",
-      "registros": 8734,
-      "dias": 365,
       "desde": "01/01/2021",
+      "dias": 365,
       "hasta": "31/12/2021",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8734,
       "tamano_bytes": 1322855,
-      "tamano_legible": "1.26 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.26 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2020,
       "archivo": "historico/ema_cerrillos_2020.xlsx",
-      "registros": 8696,
-      "dias": 364,
       "desde": "01/01/2020",
+      "dias": 364,
       "hasta": "31/12/2020",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8696,
       "tamano_bytes": 1344389,
-      "tamano_legible": "1.28 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.28 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2019,
       "archivo": "historico/ema_cerrillos_2019.xlsx",
-      "registros": 8758,
-      "dias": 365,
       "desde": "01/01/2019",
+      "dias": 365,
       "hasta": "31/12/2019",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8758,
       "tamano_bytes": 1316405,
-      "tamano_legible": "1.26 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.26 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2018,
       "archivo": "historico/ema_cerrillos_2018.xlsx",
-      "registros": 8611,
-      "dias": 359,
       "desde": "01/01/2018",
+      "dias": 359,
       "hasta": "31/12/2018",
-      "meses_wlk": 12,
       "intervalos_min": [
         1,
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8611,
       "tamano_bytes": 1267730,
-      "tamano_legible": "1.21 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.21 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2017,
       "archivo": "historico/ema_cerrillos_2017.xlsx",
-      "registros": 8708,
-      "dias": 364,
       "desde": "01/01/2017",
+      "dias": 364,
       "hasta": "31/12/2017",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8708,
       "tamano_bytes": 1232588,
-      "tamano_legible": "1.18 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.18 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2016,
       "archivo": "historico/ema_cerrillos_2016.xlsx",
-      "registros": 8782,
-      "dias": 366,
       "desde": "01/01/2016",
+      "dias": 366,
       "hasta": "31/12/2016",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8782,
       "tamano_bytes": 1232740,
-      "tamano_legible": "1.18 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.18 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2015,
       "archivo": "historico/ema_cerrillos_2015.xlsx",
-      "registros": 8755,
-      "dias": 365,
       "desde": "01/01/2015",
+      "dias": 365,
       "hasta": "31/12/2015",
-      "meses_wlk": 12,
       "intervalos_min": [
         1,
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8755,
       "tamano_bytes": 1220718,
-      "tamano_legible": "1.16 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.16 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2014,
       "archivo": "historico/ema_cerrillos_2014.xlsx",
-      "registros": 8701,
-      "dias": 359,
       "desde": "01/01/2014",
+      "dias": 359,
       "hasta": "25/12/2014",
-      "meses_wlk": 12,
       "intervalos_min": [
         1,
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8701,
       "tamano_bytes": 1194383,
-      "tamano_legible": "1.14 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.14 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2013,
       "archivo": "historico/ema_cerrillos_2013.xlsx",
-      "registros": 7599,
-      "dias": 317,
       "desde": "01/01/2013",
+      "dias": 317,
       "hasta": "31/12/2013",
-      "meses_wlk": 11,
       "intervalos_min": [
         1,
         60
       ],
+      "meses_wlk": 11,
+      "registros": 7599,
       "tamano_bytes": 1079636,
-      "tamano_legible": "1.03 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.03 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2012,
       "archivo": "historico/ema_cerrillos_2012.xlsx",
-      "registros": 8817,
-      "dias": 359,
       "desde": "01/01/2012",
+      "dias": 359,
       "hasta": "31/12/2012",
-      "meses_wlk": 12,
       "intervalos_min": [
         1,
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8817,
       "tamano_bytes": 1220825,
-      "tamano_legible": "1.16 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.16 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2011,
       "archivo": "historico/ema_cerrillos_2011.xlsx",
-      "registros": 8758,
-      "dias": 365,
       "desde": "01/01/2011",
+      "dias": 365,
       "hasta": "31/12/2011",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8758,
       "tamano_bytes": 1262041,
-      "tamano_legible": "1.20 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.20 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2010,
       "archivo": "historico/ema_cerrillos_2010.xlsx",
-      "registros": 8758,
-      "dias": 365,
       "desde": "01/01/2010",
+      "dias": 365,
       "hasta": "31/12/2010",
-      "meses_wlk": 12,
       "intervalos_min": [
         60
       ],
+      "meses_wlk": 12,
+      "registros": 8758,
       "tamano_bytes": 1259089,
-      "tamano_legible": "1.20 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.20 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2009,
       "archivo": "historico/ema_cerrillos_2009.xlsx",
-      "registros": 11721,
-      "dias": 363,
       "desde": "01/01/2009",
+      "dias": 363,
       "hasta": "31/12/2009",
-      "meses_wlk": 12,
       "intervalos_min": [
         30,
         60
       ],
+      "meses_wlk": 12,
+      "registros": 11721,
       "tamano_bytes": 1652720,
-      "tamano_legible": "1.58 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.58 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2008,
       "archivo": "historico/ema_cerrillos_2008.xlsx",
-      "registros": 17449,
-      "dias": 366,
       "desde": "01/01/2008",
+      "dias": 366,
       "hasta": "31/12/2008",
-      "meses_wlk": 12,
       "intervalos_min": [
         30
       ],
+      "meses_wlk": 12,
+      "registros": 17449,
       "tamano_bytes": 2454768,
-      "tamano_legible": "2.34 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "2.34 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2007,
       "archivo": "historico/ema_cerrillos_2007.xlsx",
-      "registros": 17397,
-      "dias": 364,
       "desde": "01/01/2007",
+      "dias": 364,
       "hasta": "31/12/2007",
-      "meses_wlk": 12,
       "intervalos_min": [
         30
       ],
+      "meses_wlk": 12,
+      "registros": 17397,
       "tamano_bytes": 2494821,
-      "tamano_legible": "2.38 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "2.38 MB"
     },
     {
+      "actualizado": "2026-12-19 02:13",
       "anio": 2006,
       "archivo": "historico/ema_cerrillos_2006.xlsx",
-      "registros": 9220,
-      "dias": 173,
       "desde": "12/07/2006",
+      "dias": 173,
       "hasta": "31/12/2006",
-      "meses_wlk": 6,
       "intervalos_min": [
         15,
         30
       ],
+      "meses_wlk": 6,
+      "registros": 9220,
       "tamano_bytes": 1328457,
-      "tamano_legible": "1.27 MB",
-      "actualizado": "2026-12-19 02:13"
+      "tamano_legible": "1.27 MB"
     }
   ]
 }
