@@ -32,6 +32,8 @@ jobs:
     steps:
       - name: Descargar repositorio (Checkout)
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -60,5 +62,16 @@ jobs:
             echo "No hay cambios nuevos en el historial Excel."
           else
             git commit -m "Auto: Actualización incremental del historial Excel (WLK/downld) [skip ci]"
-            git push
+            BRANCH="${GITHUB_REF_NAME:-main}"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin "$BRANCH" || exit 1
+              if git push origin "HEAD:$BRANCH"; then
+                echo "Push exitoso en intento $i."
+                exit 0
+              fi
+              echo "Push rechazado (intento $i), reintentando en 5s..."
+              sleep 5
+            done
+            echo "No se pudo hacer push tras 3 intentos."
+            exit 1
           fi
