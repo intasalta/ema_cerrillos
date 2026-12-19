@@ -1,7 +1,7 @@
 {
   "txt_hashes": {
-    "downld02.txt": "a4329d22f563747c201c4c151a393f1470b4354e9186bdc9cdda38774678fd25",
-    "downld08.txt": "39196337261563f55fe2885162575d0a45972668ab58afc096e5b037b2fc0d12"
+    "downld02.txt": "8922ac9d018559013f7e33c5f705c7e327231affe2e2a0ed0e3224a523ccab63",
+    "downld08.txt": "a64cbc584548f20c317f56d4fde6bc146d27886eb3ae72e786181b9c11c3da29"
   },
   "wlk_hashes": {
     "2006-07.wlk": "3ae4958cc91d34ba515722e1e5237c9ebcc913676889216ce332f069c8921f8a",
@@ -248,7 +248,7 @@
     "2026-09.wlk": "a12f165958fc472babcbfbbb98317841592b0331b7406f6eb31bb12a01904d3f",
     "2026-10.wlk": "4cdd4b1bf7136f6f15efbfed723885a630e6a9becb4ba2074d17e103471a76ef",
     "2026-11.wlk": "a45b70eec60346db4f8d2d33ae278feb000767a05a14178e983d79e1c2f45baa",
-    "2026-12.wlk": "0b9401e51e3b6ac17b10c93fac7c1573bde220ec0c375fa6791f38df482a3c5b"
+    "2026-12.wlk": "fc2da615256a0e6395807b69c6656d0224f80217f51b661096b9dfd46b66e009"
   },
   "years": {
     "2006": {
@@ -559,7 +559,7 @@
       "tamano_legible": "1.26 MB"
     },
     "2026": {
-      "actualizado": "2026-12-19 07:18",
+      "actualizado": "2026-12-19 08:18",
       "anio": 2026,
       "archivo": "historico/ema_cerrillos_2026.xlsx",
       "desde": "01/01/2026",
@@ -570,8 +570,8 @@
         60
       ],
       "meses_wlk": 12,
-      "registros": 8578,
-      "tamano_bytes": 1319324,
+      "registros": 8579,
+      "tamano_bytes": 1319472,
       "tamano_legible": "1.26 MB"
     }
   }
