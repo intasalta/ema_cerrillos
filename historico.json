@@ -1,9 +1,9 @@
 {
   "estacion": "EMA Cerrillos - INTA EEA Salta",
-  "actualizado": "2026-12-18 15:54",
+  "actualizado": "2026-12-19 02:13",
   "total_anios": 21,
   "total_dias": 7377,
-  "total_registros": 202653,
+  "total_registros": 202660,
   "rango": {
     "desde": "12/07/2006",
     "hasta": "18/12/2026"
@@ -13,14 +13,14 @@
     "dias": 7377,
     "desde": "12/07/2006",
     "hasta": "18/12/2026",
-    "tamano_bytes": 1100223,
-    "tamano_legible": "1.05 MB"
+    "tamano_bytes": 1080013,
+    "tamano_legible": "1.03 MB"
   },
   "anios": [
     {
       "anio": 2026,
       "archivo": "historico/ema_cerrillos_2026.xlsx",
-      "registros": 8565,
+      "registros": 8572,
       "dias": 352,
       "desde": "01/01/2026",
       "hasta": "18/12/2026",
@@ -29,9 +29,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1340146,
-      "tamano_legible": "1.28 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1318379,
+      "tamano_legible": "1.26 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2025,
@@ -44,9 +44,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1343399,
-      "tamano_legible": "1.28 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1319199,
+      "tamano_legible": "1.26 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2024,
@@ -59,9 +59,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1305201,
-      "tamano_legible": "1.24 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1280791,
+      "tamano_legible": "1.22 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2023,
@@ -74,9 +74,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1375771,
-      "tamano_legible": "1.31 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1351341,
+      "tamano_legible": "1.29 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2022,
@@ -89,9 +89,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1388648,
-      "tamano_legible": "1.32 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1363959,
+      "tamano_legible": "1.30 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2021,
@@ -104,9 +104,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1343433,
-      "tamano_legible": "1.28 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1322855,
+      "tamano_legible": "1.26 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2020,
@@ -119,9 +119,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1365126,
-      "tamano_legible": "1.30 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1344389,
+      "tamano_legible": "1.28 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2019,
@@ -134,9 +134,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1339083,
-      "tamano_legible": "1.28 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1316405,
+      "tamano_legible": "1.26 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2018,
@@ -150,9 +150,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1286334,
-      "tamano_legible": "1.23 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1267730,
+      "tamano_legible": "1.21 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2017,
@@ -165,9 +165,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1249278,
-      "tamano_legible": "1.19 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1232588,
+      "tamano_legible": "1.18 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2016,
@@ -180,9 +180,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1248525,
-      "tamano_legible": "1.19 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1232740,
+      "tamano_legible": "1.18 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2015,
@@ -196,9 +196,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1238983,
-      "tamano_legible": "1.18 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1220718,
+      "tamano_legible": "1.16 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2014,
@@ -212,9 +212,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1213809,
-      "tamano_legible": "1.16 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1194383,
+      "tamano_legible": "1.14 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2013,
@@ -228,9 +228,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1096152,
-      "tamano_legible": "1.05 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1079636,
+      "tamano_legible": "1.03 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2012,
@@ -244,9 +244,9 @@
         1,
         60
       ],
-      "tamano_bytes": 1240742,
-      "tamano_legible": "1.18 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1220825,
+      "tamano_legible": "1.16 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2011,
@@ -259,9 +259,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1276155,
-      "tamano_legible": "1.22 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1262041,
+      "tamano_legible": "1.20 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2010,
@@ -274,9 +274,9 @@
       "intervalos_min": [
         60
       ],
-      "tamano_bytes": 1269790,
-      "tamano_legible": "1.21 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1259089,
+      "tamano_legible": "1.20 MB",
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2009,
@@ -290,9 +290,9 @@
         30,
         60
       ],
-      "tamano_bytes": 1661080,
+      "tamano_bytes": 1652720,
       "tamano_legible": "1.58 MB",
-      "actualizado": "2026-12-18 15:54"
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2008,
@@ -305,9 +305,9 @@
       "intervalos_min": [
         30
       ],
-      "tamano_bytes": 2452073,
+      "tamano_bytes": 2454768,
       "tamano_legible": "2.34 MB",
-      "actualizado": "2026-12-18 15:54"
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2007,
@@ -320,9 +320,9 @@
       "intervalos_min": [
         30
       ],
-      "tamano_bytes": 2491446,
+      "tamano_bytes": 2494821,
       "tamano_legible": "2.38 MB",
-      "actualizado": "2026-12-18 15:54"
+      "actualizado": "2026-12-19 02:13"
     },
     {
       "anio": 2006,
@@ -336,9 +336,9 @@
         15,
         30
       ],
-      "tamano_bytes": 1323556,
-      "tamano_legible": "1.26 MB",
-      "actualizado": "2026-12-18 15:54"
+      "tamano_bytes": 1328457,
+      "tamano_legible": "1.27 MB",
+      "actualizado": "2026-12-19 02:13"
     }
   ]
 }
